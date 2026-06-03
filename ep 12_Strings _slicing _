@@ -1,0 +1,7 @@
+word='apple is good frit '
+len1=len(word)
+print(len1)
+print(word[-10:len(word)-3])
+
+nm='harrry'
+print(nm[-4:-2])

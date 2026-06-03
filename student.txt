@@ -1,0 +1,1 @@
+nav.txtpython -u "c:\Users\Navne\OneDrive\Desktop\python\ms7.py"

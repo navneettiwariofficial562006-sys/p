@@ -1,0 +1,7 @@
+
+from emp import Employee
+
+
+e = Employee("Harry")
+print(e)
+# this is an example of str method

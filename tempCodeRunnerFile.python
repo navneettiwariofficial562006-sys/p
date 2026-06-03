@@ -1,0 +1,5 @@
+name="Navneet"
+for k in name:
+    print(k)
+    if(k=='v'):
+      print( "i love dog")
